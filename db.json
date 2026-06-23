@@ -29,6 +29,76 @@
       "date": "July 22, 2022",
       "time": "11:00",
       "organizer": "Carey Wales"
+    },
+    {
+      "id": 101,
+      "category": "technology",
+      "title": "Web Development Workshop",
+      "description": "Learn modern web development techniques.",
+      "location": "Tech Hub",
+      "date": "August 15, 2022",
+      "time": "09:00",
+      "organizer": "John Smith"
+    },
+    {
+      "id": 102,
+      "category": "education",
+      "title": "AI for Beginners",
+      "description": "Introduction to artificial intelligence concepts.",
+      "location": "Innovation Center",
+      "date": "September 5, 2022",
+      "time": "14:00",
+      "organizer": "Sarah Johnson"
+    },
+    {
+      "id": 103,
+      "category": "sports",
+      "title": "City Marathon",
+      "description": "Participate in the annual city marathon.",
+      "location": "Downtown",
+      "date": "October 10, 2022",
+      "time": "07:00",
+      "organizer": "Michael Brown"
+    },
+    {
+      "id": 104,
+      "category": "music",
+      "title": "Summer Music Festival",
+      "description": "Enjoy live performances from local bands.",
+      "location": "Central Park",
+      "date": "June 18, 2022",
+      "time": "18:00",
+      "organizer": "Emily Davis"
+    },
+    {
+      "id": 105,
+      "category": "health",
+      "title": "Yoga in the Park",
+      "description": "Morning yoga session for all skill levels.",
+      "location": "Green Park",
+      "date": "May 12, 2022",
+      "time": "08:00",
+      "organizer": "Lisa White"
+    },
+    {
+      "id": 106,
+      "category": "business",
+      "title": "Startup Networking Night",
+      "description": "Meet entrepreneurs and investors.",
+      "location": "Business Center",
+      "date": "November 3, 2022",
+      "time": "19:00",
+      "organizer": "David Wilson"
+    },
+    {
+      "id": 107,
+      "category": "art",
+      "title": "Local Art Exhibition",
+      "description": "Explore artwork from emerging artists.",
+      "location": "City Gallery",
+      "date": "December 1, 2022",
+      "time": "16:00",
+      "organizer": "Anna Miller"
     }
   ]
 }
