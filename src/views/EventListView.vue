@@ -2,6 +2,9 @@
 import EventCard from '@/components/EventCard.vue'
 import EventService from '@/services/EventService'
 import { ref, onMounted, computed, watchEffect } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+const router = useRouter()
+
 const events = ref(null)
 const totalEvents = ref(0)
 const props = defineProps({
@@ -24,7 +27,7 @@ onMounted(() => {
         totalEvents.value = response.headers['x-total-count']
       })
       .catch((error) => {
-        console.log(error)
+        router.push({ name: 'NetworkError' })
       })
   })
 })
